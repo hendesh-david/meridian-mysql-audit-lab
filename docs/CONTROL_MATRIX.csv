@@ -1,0 +1,19 @@
+Domain,Control objective,Example control,Test/evidence,Priority
+1 Scope and inventory,All database assets are authorized and known,Formal schema/object inventory reconciled to approved scope,SHOW DATABASES plus privileged inventory plus management scope,High
+2 Identity and privileges,Access is unique attributable and least privilege,Quarterly access recertification and role-based grants,Accounts role edges SHOW GRANTS effective roles leaver reconciliation,High
+3 Sensitive data governance,PII copies have approval purpose and retention,Approved data extracts and data minimization,Column inventory source-to-target trace export logs retention proof,High
+4 Stored object security,Definer objects cannot bypass intended controls,Definer ownership review and restricted object creation,ROUTINES VIEWS TRIGGERS EVENTS SHOW CREATE and EXECUTE grants,High
+5 Authentication and network,Connections are authenticated and protected,Secure transport and strong account authentication,SSL status TLS vars host sockets firewall account REQUIRE clauses,High
+6 Encryption and keys,Database files logs and backups are protected at rest,Keyring-backed tablespace/log encryption and key recovery,INNODB_TABLESPACES keyring status encryption vars key backup restore,High
+7 Logging and monitoring,Relevant activity is captured and alerted,Centralized database security logging and SIEM correlation,Error/general/slow/audit evidence plus OS and SIEM alerts,High
+8 Data quality,Records are valid complete unique and consistent,Input validation and database constraints,Duplicate orphan chronology range and null testing,Medium
+9 Financial integrity,Transactions are accurate authorized and balanced,Maker-checker and independent reconciliations,Invoice/payroll recalculation payment matching GL balancing,High
+10 Backup and recovery,Data can be restored within RPO/RTO,Protected automated backups and tested PITR,Backup schedules dump verification restore logs and PITR test,High
+11 Replication and resilience,Replicas are secure monitored and recoverable,Restricted replication account TLS and read-only replicas,SHOW REPLICA STATUS grants TLS read_only lag/failover test,Medium
+12 Change management,Changes are approved attributable and reversible,Approved change tickets and controlled DDL,DDL grants object timestamps persisted vars deployment evidence,High
+13 OS hardening,Database service and files are isolated,Restricted service user AppArmor firewall protected directories,ps ss stat AppArmor UFW sudoers auditd patch evidence,High
+14 Application security,Application access is constrained and safely implemented,Parameterized SQL and narrowly scoped service identities,Code/config review secret scan app grants connection encryption,High
+15 Vendor payments,Payments are approved genuine and go to the right account,Delegation of authority plus vendor master match plus duplicate check,Vendor payment analytics against limits master data and numbering,High
+16 Period cut-off,Entries are recorded in the right period,Closed periods locked and late entries approved,Posting dates against close calendar and period-end manual journals,High
+17 Credential management,Secrets are kept only in the vault,Secret scan of tables code and scripts,Table and routine content search plus login tests,High
+18 Follow-up,Agreed actions are completed and stay in place,Independent retest before closure,Prior findings retest and management statement testing,Medium

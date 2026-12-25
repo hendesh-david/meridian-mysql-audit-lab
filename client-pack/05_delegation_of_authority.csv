@@ -1,0 +1,6 @@
+item,limit_tzs,first_approver,second_approver
+Vendor payment,below 10000000,Finance manager,not required
+Vendor payment,10000000 and above,Finance manager,Chief finance officer
+Manual journal,any amount,Finance manager who did not prepare it,not required
+Payroll run,any amount,Finance manager who did not prepare it,not required
+Entry to a closed period,any amount,Chief finance officer in writing,not required

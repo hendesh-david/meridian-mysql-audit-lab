@@ -1,0 +1,7 @@
+ref,rating,finding,agreed_action,owner,due,status_reported_by_management
+PF-2025-01,High,Shared NOC account with full privileges,Retire the shared account and issue named accounts,Peter Kileo,2026-03-31,Closed
+PF-2025-02,Medium,Client file loading is enabled on the server,Set local_infile to OFF,Grace Mhando,2026-01-31,Closed
+PF-2025-03,High,DBA works only through root,Create a named DBA account with lockout and password expiry,Peter Kileo,2026-01-31,Closed
+PF-2025-04,Medium,Backup job ran as root,Create a backup account that cannot change business data,Grace Mhando,2026-01-31,Closed
+PF-2025-05,High,Binary logs kept for three days,Extend retention to at least 14 days,Grace Mhando,2026-02-28,Closed
+PF-2025-06,High,Restores have never been tested,Test a full restore every quarter,Grace Mhando,2026-04-30,In progress

@@ -1,0 +1,50 @@
+name: meridian-audit-lab
+
+services:
+  meridian-db:
+    build: .
+    image: meridian-mysql-audit-lab:8.4
+    container_name: meridian_audit_lab
+    hostname: meridian-db
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-LabRootPassword!2026}
+      # Without this the image also creates root@'%' with the published password.
+      MYSQL_ROOT_HOST: localhost
+    ports:
+      # Loopback only. Docker publishes ports past ufw, so do not remove the address.
+      - "127.0.0.1:${MERIDIAN_PORT:-3307}:3306"
+    volumes:
+      - meridian-data:/var/lib/mysql
+    # A failed first build must stay failed. With automatic restart the image would
+    # find a data directory, skip initialisation and serve a half-loaded database.
+    restart: "no"
+    healthcheck:
+      # mysqld becomes PID 1 only after initialisation; the marker proves it finished.
+      test:
+        - CMD-SHELL
+        - >-
+          [ "$$(cat /proc/1/comm)" = mysqld ] &&
+          [ -f /var/lib/mysql/.meridian_build_complete ] &&
+          MYSQL_PWD="$$MYSQL_ROOT_PASSWORD" mysqladmin -uroot ping --silent
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 180s
+
+  # Optional: mysqlbinlog, ps and ss, which the database image does not ship.
+  # docker compose --profile workstation run --rm workstation
+  workstation:
+    profiles: [workstation]
+    build: ./workstation
+    image: meridian-audit-workstation:8.4
+    network_mode: "service:meridian-db"
+    pid: "service:meridian-db"
+    volumes:
+      - meridian-data:/var/lib/mysql:ro
+      - ./evidence:/evidence
+    working_dir: /evidence
+    stdin_open: true
+    tty: true
+
+volumes:
+  meridian-data:

@@ -1,0 +1,15 @@
+setting,approved_value,policy_clause
+require_secure_transport,ON,B4
+local_infile,OFF,B5
+secure_file_priv,a dedicated directory or NULL,B5
+log_error_verbosity,2 or 3,E2
+log_raw,OFF,B6
+default_password_lifetime,0 (service passwords rotate by ticket),B1
+validate_password component,installed with length 14,B1
+failed login lockout,5 attempts on every account,B2
+binlog_expire_logs_seconds,1209600 or more,E3
+log_bin,ON,E3
+log_bin_trust_function_creators,OFF,B5
+wait_timeout,3600,B5
+event_scheduler,ON (approved jobs only),E1
+gtid_mode,OFF (single instance),B5

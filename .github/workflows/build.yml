@@ -1,0 +1,17 @@
+name: build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build --wait --wait-timeout 420
+      - run: ./scripts/smoke-test.sh
+      - run: docker compose --profile workstation build workstation
+      - if: failure()
+        run: docker compose logs --tail 80
+      - if: always()
+        run: docker compose down -v

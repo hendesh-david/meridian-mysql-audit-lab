@@ -1,0 +1,10 @@
+event,person,database_login,from_role,to_role,effective_date,it_ticket_raised
+MOVER,Lucy Temba,m_hr_lucy,HR officer,Operations planner,2025-04-01,no
+MOVER,Baraka John,m_ops_lead,Finance supervisor,Operations lead,2025-09-01,yes
+LEAVER,Joseph Mallya,m_it_joseph,IT developer,,2025-11-28,yes
+LEAVER,Musa Kweka,m_ops_musa,Operations analyst,,2026-02-27,yes
+LEAVER,David Kessy,m_hr_david,HR officer,,2026-03-31,yes
+JOINER,Joel Mbise,m_fin_joel,,Accounts payable officer,2025-03-03,yes
+JOINER,Rehema Said,m_fin_rehema,,Accounts receivable officer,2025-03-03,yes
+LEAVER,Zara Lyimo,m_fin_zara,Finance officer,,2026-06-30,no
+LEAVER,Neema Swai,m_proc_neema,Procurement officer,,2026-08-31,no

@@ -1,0 +1,20 @@
+source,measure,declared_table,declared_value,as_at
+HR system,Employees,m_people.employees,10000,2026-11-30
+Payroll system,Payroll runs,m_people.payroll_runs,12,2026-11-30
+Payroll system,Payroll lines,m_people.payroll_lines,120000,2026-11-30
+Payroll system,Net pay per run in TZS,m_people.payroll_lines,46663526349.96,2026-11-30
+Billing system,Customers,m_core_fin.customers,15000,2026-11-30
+Procurement system,Vendors,m_core_fin.vendors,2000,2026-11-30
+Billing system,Invoices,m_core_fin.invoices,20000,2026-11-30
+Billing system,Invoice value including tax in TZS,m_core_fin.invoices,97166875800.00,2026-11-30
+Billing system,Invoice lines,m_core_fin.invoice_lines,60000,2026-11-30
+Billing system,Customer payments,m_core_fin.payments,17500,2026-11-30
+Procurement system,Vendor payment vouchers issued,m_core_fin.vendor_payments,3000,2026-11-30
+Procurement system,Vendor payment value in TZS,m_core_fin.vendor_payments,21136621500.00,2026-11-30
+General ledger,Journals,m_core_fin.gl_journals,12000,2026-11-30
+General ledger,Journal lines,m_core_fin.gl_entries,24000,2026-11-30
+Bank,Statement lines,m_core_fin.bank_statement_lines,16000,2026-11-30
+Dispatch system,Shipments,m_logistics.shipments,50000,2026-11-30
+Dispatch system,Shipment events,m_logistics.shipment_events,250000,2026-11-30
+Application servers,Access log entries,m_staging.application_access_log,25000,2026-11-30
+ETL server,Extract jobs,m_analytics.extract_job_log,800,2026-11-30

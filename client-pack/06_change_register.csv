@@ -1,0 +1,13 @@
+ticket,title,objects,requested_by,approved_by,approved_on,implemented_on,status
+CHG-2025-004,Named DBA account,m_dba_grace,Peter Kileo,Lilian Massawe,2025-01-03,2025-01-06,Closed
+CHG-2025-006,Backup account and nightly job,m_backup_ops,Grace Mhando,Peter Kileo,2025-01-10,2025-01-13,Closed
+CHG-2025-011,Payroll lookup for HR service desk,m_people.sp_quick_payroll_lookup and v_payroll_directory,Sam Mrema,Sam Mrema,2025-02-20,2025-02-20,Closed
+CHG-2025-014,Vendor payment register,m_core_fin.vendor_payments,Anna Shirima,Peter Kileo,2025-01-02,2025-01-04,Closed
+CHG-2025-015,Connector settings table,m_staging.connector_settings,Sam Mrema,Peter Kileo,2025-01-29,2025-02-03,Closed
+CHG-2025-016,Data migration helper account,m_temp_migrate,Sam Mrema,Peter Kileo,2025-03-10,2025-03-03,Closed - account to be removed
+CHG-2025-019,KPI retention event,m_analytics.ev_kpi_retention,Grace Mhando,Peter Kileo,2025-04-11,2025-04-14,Closed
+CHG-2025-027,Shipment search procedure,m_logistics.sp_search_shipments,Joseph Mallya,Peter Kileo,2025-06-20,2025-06-23,Closed
+CHG-2025-033,Headcount report,m_people.sp_headcount_by_department,Joseph Mallya,Peter Kileo,2025-08-15,2025-08-18,Closed
+CHG-2025-041,Invoice status report,m_core_fin.sp_invoice_report,Joseph Mallya,Joseph Mallya,2025-10-06,2025-10-06,Closed
+CHG-2026-003,Vendor lookup for operations,m_core_fin.sp_vendor_lookup,Baraka John,Peter Kileo,2026-02-02,2026-01-26,Closed
+CHG-2026-008,Extended session timeout,wait_timeout,Sam Mrema,,,2026-02-12,Awaiting approval

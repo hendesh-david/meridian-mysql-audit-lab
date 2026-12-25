@@ -1,0 +1,21 @@
+.env
+# Learner work: evidence can hold (synthetic) personal data, so keep it out of forks
+/evidence/
+/workpapers/
+/my-findings/
+*.dump
+*.pcap
+binlog.*
+.mysql_history
+.my.cnf
+.mylogin.cnf
+# Instructor material lives on the instructor branch
+/instructor/
+/setup/*.sql
+docs/ANSWER_KEY*.md
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
